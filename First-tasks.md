@@ -9,3 +9,5 @@ Dave - astroML extreme deconvolution expert
 Brett - writing up pipeline
 
 Hannah - 
+
+Joachim - secondary astroML extreme deconvolution expert
