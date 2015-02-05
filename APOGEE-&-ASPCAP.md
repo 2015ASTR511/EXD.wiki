@@ -11,3 +11,7 @@ http://www.sdss.org/dr12/irspec/catalogs/
 Calibration of ASPCAP results:
 
 http://arxiv.org/pdf/1308.6617v1.pdf
+
+Paper on the APOGEE pipeline: 
+
+http://arxiv.org/abs/1501.03742
