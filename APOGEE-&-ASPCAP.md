@@ -1,8 +1,12 @@
 http://www.sdss.org/dr12/irspec/spectro_data/
 
 Stellar parameters:
+
 http://www.sdss.org/dr12/irspec/parameters/
 
+Data catalogs:
+
+http://www.sdss.org/dr12/irspec/catalogs/
 
 Calibration of ASPCAP results:
 
