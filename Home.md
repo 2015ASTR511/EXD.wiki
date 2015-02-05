@@ -21,6 +21,6 @@ we will use Extreme Deconvolution method to quantify the
 
 Data will be on scratch space. Access this space at: 
 ```
-/astro/store/scratch/tmp/
+/astro/store/scratch/tmp/EXD
 ```
 ### [Our Paper](https://www.sharelatex.com/project/54d3ea6f5460d3712c087066)
