@@ -8,6 +8,6 @@ Dave - astroML extreme deconvolution expert
 
 Brett - writing up pipeline
 
-Hannah - 
+Hannah - summarize data products and accuracy (http://arxiv.org/pdf/1501.04110v1.pdf)
 
 Joachim - secondary astroML extreme deconvolution expert
