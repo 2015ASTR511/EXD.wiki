@@ -1,0 +1,1 @@
+http://www.sdss.org/dr12/irspec/spectro_data/
